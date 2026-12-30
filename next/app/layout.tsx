@@ -11,6 +11,17 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
+  openGraph: {
+    type: "website",
+    siteName: "Sports Fiesta",
+    images: [{
+      url: "https://sptc-fiesta.vercel.app/share.png",
+      width: 1200,
+      height: 630,
+      alt: "Sports Fiesta · Fixtures, live scores and standings",
+    }],
+  },
+  twitter: { card: "summary_large_image" },
   title: {
     default: "Sports Fiesta",
     template: "%s | Sports Fiesta",
